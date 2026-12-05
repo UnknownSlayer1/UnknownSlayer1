@@ -4,11 +4,11 @@
 
 3.6 GPA | Eligible for U.S. Security Clearance | Amherst, MA
 
-I build at the intersection of hardware, embedded firmware, and systems software, from Verilog video pipelines on FPGAs and real-time ESP32-S3 control loops to Unix/C systems programming and full-stack applications.
+I build at the intersection of hardware, embedded firmware, and systems software, from Verilog video pipelines on FPGAs and real-time ESP32-S3 control loops to Unix/C systems programming and full stack applications.
 
 ## Core Technical Stack
 
-* **Embedded & Firmware:** ESP32 / ESP32-S3, C/C++, FreeRTOS, PWM Actuation, UART / Serial (115200 baud), Hardware Timers, ADC & GPIO
+* **Embedded & Firmware:** ESP32 / ESP32-S3, C/C++, FreeRTOS, PWM Actuation, UART / Serial , Hardware Timers, ADC & GPIO
 * **FPGA & Digital Design:** Gowin Tang Nano 9K FPGA, Verilog, HDMI Video Pipeline, Digital & Computer Systems, Circuit Analysis
 * **Systems & Software:** Unix/C Systems Programming, Python, MATLAB (DSP), OpenCV, MediaPipe, TypeScript, Firebase, Git/GitHub
 
@@ -27,7 +27,7 @@ Built a real-time OpenCV tracking pipeline in Python that computes spatial X/Y t
 ### [Smart Macro AI](https://github.com/UnknownSlayer1/Smart-Macro-AI)
 **TypeScript | Firebase | LLM API Integration**
 
-Architected a responsive full-stack web application using Firebase for real-time backend data management, API connectivity, and end-to-end deployment.
+Architected a responsive full-stack web application using Firebase for real-time backend data management, API connectivity, and end to end deployment.
 
 ### [AI Semantic Cache](https://github.com/UnknownSlayer1/AI-Semantic-Cache)
 **Python | Semantic Caching**
@@ -37,7 +37,7 @@ Implemented a semantic caching layer for LLM queries to reduce response latency 
 ### [Embedded Sensor DSP Simulation](https://github.com/UnknownSlayer1/Embedded-Sensor-DSP-Simulation)
 **MATLAB | Digital Signal Processing**
 
-Modeled realistic noise in optical distance sensors (LiDAR) and implemented a discrete-time Moving Average low-pass filter, reducing Root Mean Square Error (RMSE) by 70% against raw input.
+Modeled realistic noise in optical distance sensors (LiDAR) and implemented a discrete time Moving Average low pass filter, reducing Root Mean Square Error (RMSE) by 70% against raw input.
 
 ## Relevant Coursework (UMass Amherst ECE)
 
