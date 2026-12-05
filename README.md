@@ -29,17 +29,10 @@ Architected a responsive full-stack web application using Firebase for real-time
 
 Designed and verified an HDMI video pipeline on the Tang Nano 9K FPGA, driving real-time pixel generation for moving squares and an on-screen status bar.
 
-
-
 ### [AI Semantic Cache](https://github.com/UnknownSlayer1/AI-Semantic-Cache)
 **Python | Semantic Caching**
 
 Implemented a semantic caching layer for LLM queries to reduce response latency and avoid redundant API calls.
-
-### [Embedded Sensor DSP Simulation](https://github.com/UnknownSlayer1/Embedded-Sensor-DSP-Simulation)
-**MATLAB | Digital Signal Processing**
-
-Modeled realistic noise in optical distance sensors (LiDAR) and implemented a discrete time Moving Average low pass filter, reducing Root Mean Square Error (RMSE) by 70% against raw input.
 
 ## Relevant Coursework (UMass Amherst ECE)
 
