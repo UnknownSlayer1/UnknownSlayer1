@@ -14,11 +14,6 @@ I build at the intersection of hardware, embedded firmware, and systems software
 
 ## Featured Projects
 
-### [Tang Nano 9K HDMI Video Pipeline](https://github.com/UnknownSlayer1/tang-nano-9k-hdmi-engine)
-**Verilog | Gowin Tang Nano 9K FPGA**
-
-Designed and verified an HDMI video pipeline on the Tang Nano 9K FPGA, driving real-time pixel generation for moving squares and an on-screen status bar.
-
 ### [ESP32 Dual-Axis Face Tracking Turret](https://github.com/UnknownSlayer1/ESP32-Facial-Tracking-Turret)
 **C++ | Python | OpenCV | ESP32-S3 | UART / PWM**
 
@@ -28,6 +23,13 @@ Built a real-time OpenCV tracking pipeline in Python that computes spatial X/Y t
 **TypeScript | Firebase | LLM API Integration**
 
 Architected a responsive full-stack web application using Firebase for real-time backend data management, API connectivity, and end to end deployment.
+
+### [Tang Nano 9K HDMI Video Pipeline](https://github.com/UnknownSlayer1/tang-nano-9k-hdmi-engine)
+**Verilog | Gowin Tang Nano 9K FPGA**
+
+Designed and verified an HDMI video pipeline on the Tang Nano 9K FPGA, driving real-time pixel generation for moving squares and an on-screen status bar.
+
+
 
 ### [AI Semantic Cache](https://github.com/UnknownSlayer1/AI-Semantic-Cache)
 **Python | Semantic Caching**
